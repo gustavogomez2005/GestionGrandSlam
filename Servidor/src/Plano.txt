@@ -1,0 +1,21 @@
+grand-slam-api/
+├── certs/
+│   ├── server.key              # Clave privada SSL (OpenSSL)
+│   └── server.cert             # Certificado SSL autofirmado o CA
+├── src/
+│   ├── config/
+│   │   └── db.js               # Pool de conexiones mysql2/promise
+│   ├── middlewares/
+│   │   ├── authMiddleware.js   # Verificación JWT, lista negra (logout) y RBAC
+│   │   └── validators.js       # Reglas express-validator (alfabético, numérico, duplicados)
+│   ├── controllers/
+│   │   ├── authController.js   # Registro, Login multimodal, Bloqueo, Recuperación, Logout
+│   │   ├── partidosController.js
+│   │   └── reportesController.js
+│   ├── routes/
+│   │   ├── authRoutes.js
+│   │   └── reportesRoutes.js
+│   └── app.js
+├── .env
+├── package.json
+└── server.js                   # Arranque del servidor HTTPS

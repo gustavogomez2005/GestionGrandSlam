@@ -1,0 +1,20 @@
+grand-slam-web/
+├── index.html
+├── package.json
+├── vite.config.js
+└── src/
+    ├── api/
+    │   └── axiosClient.js         # Cliente Axios con interceptor JWT y manejo de sesión
+    ├── context/
+    │   └── AuthContext.jsx        # Estado global de usuario, rol y cierre de sesión
+    ├── styles/
+    │   └── global.css             # Sistema de diseño responsivo (Mobile-First)
+    ├── components/
+    │   ├── Navbar.jsx             # Barra de navegación adaptable con control de roles
+    │   ├── AuthMultimodal.jsx     # Login flexible, OAuth, Huella/Voz, QR, Registro y Recuperación
+    │   ├── JugadoresCrud.jsx      # CRUD de jugadores (apátridas y multinacionales)
+    │   ├── PartidosCrud.jsx       # Registro de partidos (individuales y dobles)
+    │   └── ReportesPanel.jsx      # Los 4 reportes analíticos del Grand Slam
+    ├── App.jsx
+    └── main.jsx
+    
